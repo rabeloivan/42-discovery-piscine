@@ -1,0 +1,47 @@
+body {
+	font-family: Arial, sans-serif;
+}
+
+h1 {
+	margin-bottom: 5px;
+	text-align: center;
+}
+
+p {
+	margin-top: 0;
+	color: grey;
+	font-style: italic;
+	text-align: center;
+}
+
+details {
+	width: 150px;
+	overflow: hidden;
+	margin: 50px auto;
+	border: 1px solid darkslategrey;
+	border-radius: 8px;
+	box-shadow: 0 4px 8px lightgrey;
+}
+
+summary {
+	padding: 15px 10px;
+	background-color: darkslategrey;
+	color: white;
+	font-weight: bold;
+	cursor: pointer;
+}
+
+ul {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+}
+
+li {
+	padding: 10px;
+	border-top: 1px solid lightgrey;
+}
+
+li:hover {
+	background-color: whitesmoke;
+}

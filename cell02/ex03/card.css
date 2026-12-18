@@ -1,0 +1,54 @@
+body {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	min-height: 100vh;
+	margin: 0;
+	font-family: Arial, sans-serif;
+}
+
+table {
+	width: 250px;
+	border-radius: 8px;
+	box-shadow: 0 4px 8px lightgrey;
+	text-align: center;
+}
+
+td {
+	padding: 10px;
+}
+
+.picture {
+	width: 100%;
+	border-radius: 8px;
+}
+
+.login {
+	font-size: 24px;
+	font-weight: bold;
+}
+
+.description {
+	color: grey;
+}
+
+.socials a {
+	text-decoration: none;
+}
+
+.socials img {
+	width: 24px;
+}
+
+button {
+	width: 100%;
+	padding: 10px;
+	border: none;
+	border-radius: 8px;
+	background-color: darkslategrey;
+	color: white;
+	font-family: inherit;
+	font-size: 16px;
+	cursor: pointer;
+}
