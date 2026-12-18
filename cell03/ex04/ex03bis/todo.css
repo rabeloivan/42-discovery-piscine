@@ -1,0 +1,19 @@
+body {
+	font-family: Arial, sans-serif;
+}
+
+button {
+	padding: 10px 20px;
+	border: none;
+	border-radius: 8px;
+	background-color: darkslategrey;
+	color: white;
+	font-family: inherit;
+	font-size: 16px;
+	cursor: pointer;
+}
+
+#ft_list div {
+	padding: 10px;
+	border-bottom: 1px solid lightgrey;
+}

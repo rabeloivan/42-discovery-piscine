@@ -1,0 +1,22 @@
+body {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	min-height: 100vh;
+	margin: 0;
+	font-family: Arial, sans-serif;
+}
+
+input, select {
+	padding: 10px;
+	font-family: inherit;
+	font-size: 16px;
+}
+
+input[type="submit"] {
+	border: none;
+	border-radius: 8px;
+	background-color: darkslategrey;
+	color: white;
+	cursor: pointer;
+}
