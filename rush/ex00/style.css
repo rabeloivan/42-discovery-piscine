@@ -1,0 +1,21 @@
+html {
+	scroll-padding-top: 53px;
+}
+
+.main-color {
+	background-color: darkslategrey;
+}
+
+.photo {
+	width: 200px;
+	height: 200px;
+	object-fit: cover;
+}
+
+.btn {
+	transition: transform 160ms ease-out;
+}
+
+.btn:active {
+	transform: scale(0.97);
+}
